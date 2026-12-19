@@ -16,7 +16,7 @@
     "plugins:check": "sh scripts/check-plugins.sh"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/node": "22.20.8",
     "typescript": "7.0.2"
   }
